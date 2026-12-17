@@ -1,5 +1,5 @@
-const CLAVE = "Norman";
-const PISTA = "Tu novio preferido es...";
+const CLAVE = "Pepa";
+const PISTA = "Nuestro angelito en el cielo";
 
 function checkPassword() {
   const pass = document.getElementById("password").value;
